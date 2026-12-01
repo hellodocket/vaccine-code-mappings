@@ -1614,11 +1614,11 @@
       "use_gtin": null,
       "sale_last_updated": "2026-09-17",
       "use_last_updated": "2026-09-16",
-      "fill_volume_ml": 0.48,
+      "fill_volume_ml": null,
       "dose_volume_ml": 0.3,
-      "doses_per_container": 1,
-      "container_type": "VIAL, SINGLE-DOSE",
-      "packaging_description": "10 VIAL, SINGLE-DOSE in 1 CARTON (0069-2501-10)  / .48 mL in 1 VIAL, SINGLE-DOSE (0069-2501-01)"
+      "doses_per_container": null,
+      "container_type": null,
+      "packaging_description": null
     },
     {
       "cvx_code": "309",
