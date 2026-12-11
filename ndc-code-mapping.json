@@ -7118,7 +7118,7 @@
       "dose_volume_ml": null,
       "doses_per_container": null,
       "container_type": "KIT",
-      "packaging_description": "1 KIT in 1 CARTON (50632-010-01)  *  1 mL in 1 SYRINGE (50632-011-01)  *  1 mL in 1 VIAL, GLASS (50632-013-01)"
+      "packaging_description": "1 KIT in 1 CARTON (50632-010-01)  *  1 mL in 1 VIAL, GLASS (50632-013-01)  *  1 mL in 1 SYRINGE (50632-011-01)"
     },
     {
       "cvx_code": "174",
@@ -7774,11 +7774,11 @@
       "use_gtin": "10358160811439",
       "sale_last_updated": "2026-09-01",
       "use_last_updated": "2026-09-01",
-      "fill_volume_ml": null,
+      "fill_volume_ml": 0.5,
       "dose_volume_ml": null,
-      "doses_per_container": null,
-      "container_type": null,
-      "packaging_description": null
+      "doses_per_container": 1,
+      "container_type": "SYRINGE",
+      "packaging_description": "10 SYRINGE in 1 CARTON (58160-811-52)  / .5 mL in 1 SYRINGE (58160-811-43)"
     },
     {
       "cvx_code": "130",
